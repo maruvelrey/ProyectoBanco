@@ -1,0 +1,10 @@
+==================================================
+TICKET GENERADO:     N0001
+DPI CIUDADANO:       545453434343
+IDENTIDAD CAPTURADA: gffggfhgfhgf ghgfhgfhghgh
+SERVICIO ATENDIDO:   Caja - Retiros y Depósitos
+MOTIVO DETALLADO:    hvghgfhghgfhgfhg
+VENTANILLA ASIGNADA: Ventanilla 1
+CSV STRING:          N0001,545453434343,gffggfhgfhgf ghgfhgfhghgh,NORMAL,Caja - Retiros y Depósitos,hvghgfhghgfhgfhg,2026-06-08 19:12:31,2026-06-08 19:12:36,2026-06-08 19:12:45,Ventanilla 1
+==================================================
+
